@@ -1,0 +1,8 @@
+Desde mi punto de vista es importante que las comunidades puedan crear 
+sus propias herramientas tecnológicas porque así pueden resolver problemas de su entorno 
+e una forma más fácil y cercana. Tecnologías abiertas como Node.js ayudan a que más personas 
+aprendan a programar y creen proyectos sin gastar mucho dinero. Además cualquiera puede 
+mejorar las herramientas y compartir ideas con otros. Esto hace que la tecnología sea más 
+accesible y útil para todos. También permite que las soluciones se adapten mejor a las 
+necesidades de cada comunidad. Al mismo tiempo se aprende más sobre tecnología y trabajo en 
+equipo. Así las personas no dependen solo de grandes empresas para crear cosas útiles.
